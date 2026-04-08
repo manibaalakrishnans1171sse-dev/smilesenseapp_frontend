@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/ClinicalCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/ivMetricIcon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@color/primary_blue_light"
+            android:padding="8dp"
+            android:src="@drawable/ic_info"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium"
+            app:tint="@color/primary_blue" />
+
+        <TextView
+            android:id="@+id/tvMetricLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Interpupillary Dis (IPD)"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/tvMetricValue"
+            app:layout_constraintStart_toEndOf="@id/ivMetricIcon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvMetricReference"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Reference: 63.0mm"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tvMetricValue"
+            app:layout_constraintStart_toStartOf="@id/tvMetricLabel"
+            app:layout_constraintTop_toBottomOf="@id/tvMetricLabel" />
+
+        <TextView
+            android:id="@+id/tvMetricValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="63.5 mm"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvMetricChange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+0.5 mm"
+            android:textColor="@color/primary_blue"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvMetricValue" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

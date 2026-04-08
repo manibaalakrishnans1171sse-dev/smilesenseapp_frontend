@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#2D6CDF</color>
+    <color name="primary_blue_light">#EAF2FF</color>
+    <color name="background_light">#F5F7FB</color>
+    <color name="bg_light_gray">#F5F7FB</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+
+    <color name="success_green">#10B981</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="divider_color">#E5E7EB</color>
+    <color name="teal_bg">#008080</color>
+
+    <!-- Clinical Professional Palette -->
+    <color name="primary_blue_matte">#2D6CDF</color>
+    <color name="surface_clinical">#F8F9FA</color>
+    <color name="text_slate_main">#1F2937</color>
+    <color name="text_slate_muted">#4B5563</color>
+    <color name="accent_medical_soft">#0EA5E9</color>
+
+    <!-- 2050 Futuristic Palette (Refined) -->
+    <color name="cyber_blue">#0EA5E9</color>
+    <color name="cyber_blue_dark">#0F172A</color>
+    <color name="cyber_glow">#38BDF8</color>
+    <color name="glass_white">#F1F5F9</color>
+    <color name="neon_gradient_start">#2D6CDF</color>
+    <color name="neon_gradient_end">#1E40AF</color>
+    <color name="medical_cyan">#0EA5E9</color>
+    <color name="surface_dark">#0F172A</color>
+</resources>
